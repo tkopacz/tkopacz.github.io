@@ -73,7 +73,7 @@ sass:
   style: :expanded # You might prefer to minify using :compressed
 
 # Use the following plug-ins
-gems:
+pligins:
   - jekyll-sitemap # Create a sitemap using the official Jekyll sitemap gem
   - jekyll-feed # Create an Atom feed using the official Jekyll feed gem
 
@@ -91,4 +91,4 @@ measurement_id:
     google:
       measurement_id       : "G-NYW6NC9R5P"
       anonymize_ip         : false
-theme: Architect
+theme: architect
