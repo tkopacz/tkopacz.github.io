@@ -91,3 +91,4 @@ measurement_id:
     google:
       measurement_id       : "G-NYW6NC9R5P"
       anonymize_ip         : false
+theme: Architect
