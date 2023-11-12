@@ -73,9 +73,10 @@ sass:
   style: :expanded # You might prefer to minify using :compressed
 
 # Use the following plug-ins
-pligins:
+plugins:
   - jekyll-sitemap # Create a sitemap using the official Jekyll sitemap gem
   - jekyll-feed # Create an Atom feed using the official Jekyll feed gem
+  - jekyll-remote-theme # add this line to the plugins list if you already have one
 
 # Exclude these files from your production _site
 exclude:
@@ -91,4 +92,4 @@ measurement_id:
     google:
       measurement_id       : "G-NYW6NC9R5P"
       anonymize_ip         : false
-theme: architect
+remote_theme: pages-themes/architect@v0.2.0
