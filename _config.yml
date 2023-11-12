@@ -93,3 +93,4 @@ measurement_id:
       measurement_id       : "G-NYW6NC9R5P"
       anonymize_ip         : false
 remote_theme: pages-themes/architect@v0.2.0
+theme: architect
